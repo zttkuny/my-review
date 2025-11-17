@@ -1,0 +1,25 @@
+server:
+  http:
+    addr: 0.0.0.0:8000
+    timeout: 1s
+  grpc:
+    addr: 0.0.0.0:9000
+    timeout: 1s
+data:
+  database:
+    driver: mysql
+    source: root:236059@tcp(127.0.0.1:3306)/db2?parseTime=True&loc=Local
+  redis:
+    addr: 127.0.0.1:6379
+    read_timeout: 0.2s
+    write_timeout: 0.2s
+snowflake:
+  start_time: "2023-10-01"
+  machineID: 1
+consul:
+  address:  127.0.0.1:8500
+  scheme: http
+Es:
+  addresses:
+    - 127.0.0.1:9092
+  index:
